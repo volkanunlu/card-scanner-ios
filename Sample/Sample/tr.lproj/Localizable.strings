@@ -1,0 +1,11 @@
+"number" = "Kart numarası";
+"empty" = "Henüz okunmadı";
+"read %@" = "%@ okundu. Numaranın doğru olduğunu kontrol et.";
+"invalid" = "Bu geçerli bir kart numarası değil";
+"scan" = "Kartı okut";
+"photo" = "Fotoğraf seç";
+"not_found" = "Kart numarası bulunamadı";
+"hint" = "Kartı çerçeveye yerleştir";
+"seen" = "Numara görüldü, sabit tut";
+"cancel" = "Vazgeç";
+"light" = "Işık";

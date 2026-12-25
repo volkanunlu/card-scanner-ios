@@ -1,0 +1,11 @@
+"number" = "Card number";
+"empty" = "Nothing read yet";
+"read %@" = "%@ read. Check that the number is right.";
+"invalid" = "This is not a valid card number";
+"scan" = "Scan card";
+"photo" = "Choose a photo";
+"not_found" = "No card number found";
+"hint" = "Fit the card in the frame";
+"seen" = "Number found, hold still";
+"cancel" = "Cancel";
+"light" = "Light";
